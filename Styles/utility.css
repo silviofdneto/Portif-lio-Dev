@@ -1,0 +1,56 @@
+.red {
+  color: var(--red);
+}
+
+.purple {
+  color: var(--purple);
+}
+
+.gray-100{
+  color: var(--gray-100);
+}
+
+.flex {
+  display: flex;
+}
+
+.text-sm {
+  font: var(--text-sm);
+}
+
+.subtitle {
+  font: var(--subtitle);
+}
+
+.center {  align-items: center;}
+
+.container { display: grid;}
+
+.title-sm {
+  font: var(--title-sm);
+}
+
+.title-md {
+  font: var(--title-md);
+}
+
+.bg-g {
+  background-color: var(--gray-400);
+  border-radius: 999px;
+}
+
+.bg-g p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 330px);
+  gap: 24px;
+}
+

@@ -1,0 +1,36 @@
+header proj {
+  display: flex;
+  padding-block: 88px 120px;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--grey-600);
+  f {
+    margin-block: 8px 56px;
+    display: flex;
+  }
+}
+
+header proj article {
+
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  
+  img {
+    width: 48px;
+  }
+
+  ju {
+    flex-direction: column;
+    padding: 20px;
+    background-color: var(--grey-600);
+    border: 2px solid var(--grey-500);
+    border-radius: 12px;
+
+    p {
+      color: var(--gray-100);
+      margin-block: 20px 8px;
+    }
+  }
+}

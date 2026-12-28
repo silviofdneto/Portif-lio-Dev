@@ -1,0 +1,47 @@
+
+apr {
+  display: flex;
+  flex-direction: column;
+
+  img {
+    width: 112px;
+    margin-block: 128px 64px;
+  }
+  h1 {
+    color: var(--gray-100);
+    font: var(--title-lg);
+    padding-block: 8px 20px;
+  }
+  p {
+    font: var (--subtitle);
+  }
+  t {
+    width: 680px;
+  }
+
+}
+
+figu {
+  justify-content: center;
+  gap: 8px;
+  padding-block: 80px 94px;
+  
+ & :p {
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+ }
+  
+  img {
+    width: 24px;
+  }
+  
+}
+
+las {
+  display: flex;
+  justify-content: center;
+}
+

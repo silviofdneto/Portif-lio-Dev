@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --red: #E3646E;
+  --purple: #BB72E9;
+  --blue: #3996DB;
+  --green: #82BC4F;
+  --yellow: #EABD5F;
+  --gray-100: #E2E4E9;
+  --gray-200:#C0C4CE;
+  --gray-300: #878EA1;
+  --gray-400:#292C34;
+  --grey-500:#16181D;
+  --grey-600:#0D0E11;
+
+  --font-family-A:'Asap', Sans-serif;
+  --title-lg: 700 56px/120% var(--font-family-A);
+  --title-md: 700 24px/120% var(--font-family-A);
+  --title-sm: 700 16px/120% var(--font-family-A);
+
+  --font-family-I: 'Inconsolata', Sans-serif;
+  --subtitle: 400 20px/120% var(--font-family-I);
+
+  --font-family-M: 'Maven Pro', Sans-serif;
+  --text-md: 400 16px/140% var(--font-family-M);
+  --text-sm: 400 14px/140% var(--font-family-M);
+}
+
+
+body { color: var(--gray-300);
+}
+
+header fun {
+  background: url(../assets/Background_Intro.png) center / cover no-repeat;
+}
+
+header {
+  background-color: var(--grey-500);
+}
+
+main {
+  background: url(../assets/Background_Contacts.png) center / cover no-repeat;
+}
